@@ -127,7 +127,7 @@ const CPIMappingView = ({
       right: rightOffset,
       bottom: bottomOffset,
       backgroundColor: 'white',
-      border: '1.5px solid #07679C',
+      border: '1.5px solid #2A6E93',
       borderRadius: '4px',
       minWidth: '12px',
       height: '12px',
@@ -140,7 +140,7 @@ const CPIMappingView = ({
       fontStyle: 'normal',
       lineHeight: '16px',
       letterSpacing: '-0.02em',
-      color: '#07679C',
+      color: '#2A6E93',
       fontFamily: 'Open Sans',
       boxShadow,
     };

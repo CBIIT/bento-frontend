@@ -107,11 +107,18 @@ export function convertToCSV(jsonse, keysToInclude, header) {
   return str;
 }
 
+/** Columns shown in the table, or marked downloadOnly (hidden in the UI, included in export). */
+const isIncludedInDownload = ({ display, downloadOnly }) => Boolean(display || downloadOnly);
+
+export function getDownloadColumns(columns = []) {
+  return columns.filter(({ cellType }) => !actionCellTypes.includes(cellType))
+    .filter(({ cellStyle }) => !notIncludedCellStyle.includes(cellStyle))
+    .filter(isIncludedInDownload);
+}
+
 export function downloadCSV(tableData, table, downloadFileName) {
   const { columns = [] } = table;
-  const filterColumns = columns.filter(({ cellType }) => !actionCellTypes.includes(cellType))
-    .filter(({ cellStyle }) => !notIncludedCellStyle.includes(cellStyle))
-    .filter(({ display }) => display);
+  const filterColumns = getDownloadColumns(columns);
   const formatDataVal = formatColumnValues(filterColumns, tableData);
   const jsonse = JSON.stringify(formatDataVal);
   const keysToInclude = filterColumns.filter(({ dataField }) => dataField)
@@ -132,9 +139,8 @@ export function downloadCSV(tableData, table, downloadFileName) {
 
 export function downloadJson(tableData, table, downloadFileName) {
   const { columns = [] } = table;
-  const toDelete = columns.filter((e) => !e.display);
-  const filterColumns = columns.filter(({ cellType }) => !actionCellTypes.includes(cellType))
-    .filter(({ display }) => display);
+  const toDelete = columns.filter((e) => !e.display && !e.downloadOnly);
+  const filterColumns = getDownloadColumns(columns);
   let formatDataVal = formatColumnValues(filterColumns, tableData);
   formatDataVal = formatDataVal.map((entry) => {
     const toReturn = { ...entry };

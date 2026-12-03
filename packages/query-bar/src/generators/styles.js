@@ -3,9 +3,11 @@
  */
 export default () => ({
   queryWrapper: {
-    backgroundColor: '#f1f1f1',
-    padding: '5px 15px 15px 15px',
+    backgroundColor: '#FFFFFF',
+    padding: '5px 15px 15px 27px',
     overflowY: 'auto',
+    borderBottom: '1px solid #B0B0B0',
+    boxShadow: 'inset 0 4px 6px -1px rgba(0, 0, 0, 0.25)',
   },
   queryContainer: {
     marginLeft: 5,
@@ -63,8 +65,6 @@ export default () => ({
     fontWeight: 'bold',
   },
   clearQueryButton: {
-    margin: '1px',
-    marginLeft: -6,
     fontWeight: 600,
     fontSize: '12px',
     color: '#fff',
@@ -105,73 +105,73 @@ export default () => ({
     backgroundColor: '#F5C3F1',
   },
   facetSectionDiagnosis: {
-    color: '#357288',
+    color: '#307F9C',
   },
   facetSectionDiagnosisBackground: {
-    backgroundColor: '#E4ECE9',
+    backgroundColor: '#98D6EC',
     border: '1px solid #646464',
   },
   facetSectionGeneticanalysis: {
-    color: '#8C3F8D',
+    color: '#9D6C00',
   },
   facetSectionGeneticanalysisBackground: {
-    backgroundColor: '#E1C9E140',
+    backgroundColor: '#FFDA8A',
     border: '1px solid #646464',
   },
   facetSectionDemographics: {
-    color: '#4555AB',
+    color: '#358778',
   },
   facetSectionDemographicsBackground: {
-    backgroundColor: '#4555AB30',
+    backgroundColor: '#A2E0D2',
     border: '1px solid #646464',
   },
   facetSectionSurvival: {
-    color: '#907642',
+    color: '#9852DC',
   },
   facetSectionSurvivalBackground: {
-    backgroundColor: '#F0DFBD40',
+    backgroundColor: '#CEA3F8',
     border: '1px solid #646464',
   },
   facetSectionTreatment: {
-    color: '#A85348',
+    color: '#187665',
   },
   facetSectionTreatmentBackground: {
-    backgroundColor: '#F8D7D240',
+    backgroundColor: '#91B6AF',
     border: '1px solid #646464',
   },
   facetSectionTreatmentresponse: {
-    color: '#1F6BBF',
+    color: '#862405',
   },
   facetSectionTreatmentresponseBackground: {
-    backgroundColor: '#CEDEF040',
+    backgroundColor: '#DDA0A0',
     border: '1px solid #646464',
   },
   facetSectionSamples: {
-    color: '#14A773',
+    color: '#307F9C',
   },
   facetSectionSamplesBackground: {
-    backgroundColor: '#DDEAE540',
+    backgroundColor: '#98D6EC',
     border: '1px solid #646464',
   },
   facetSectionStudy: {
-    color: '#357288',
+    color: '#9D6C00',
   },
   facetSectionStudyBackground: {
-    backgroundColor: '#E4ECE9',
+    backgroundColor: '#FFDA8A',
     border: '1px solid #646464',
   },
   facetSectionDatacategory: {
-    color: '#357288',
+    color: '#307F9C',
   },
   facetSectionDatacategoryBackground: {
-    backgroundColor: '#E4ECE9',
+    backgroundColor: '#98D6EC',
     border: '1px solid #646464',
   },
   facetSectionSequencinglibrary: {
-    color: '#8C3F8D',
+    color: '#9D6C00',
   },
   facetSectionSequencinglibraryBackground: {
-    backgroundColor: '#E1C9E140',
+    backgroundColor: '#FFDA8A',
     border: '1px solid #646464',
   },
   localFindAssociatedIdsBackground: {

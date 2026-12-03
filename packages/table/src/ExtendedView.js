@@ -15,7 +15,7 @@ const downloadAreaStyle = {
   display: 'flex',
   justifyContent: 'space-between',
   alignItems: 'center',
-  borderTop: '1px solid #8A7F7C',
+  borderTop: '3px solid #8A7F7C',
   paddingRight: '48px',
   paddingTop: '5px',
   paddingBottom: '5px',
@@ -25,7 +25,7 @@ const searchBarContainerStyle = {
   display: 'flex',
   alignItems: 'center',
   marginRight: 'auto',
-  paddingLeft: '18px',
+  paddingLeft: '20px',
 };
 
 const getSearchBarWrapperStyle = (isFocused) => ({

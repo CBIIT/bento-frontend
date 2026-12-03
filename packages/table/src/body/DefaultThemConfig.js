@@ -44,7 +44,7 @@ const defaultTheme = () => ({
   MuiCheckbox: {
     colorSecondary: {
       '&.Mui-checked': {
-        color: '#8DCAFF',
+        color: '#6D5F5B',
       },
     },
     root: {
