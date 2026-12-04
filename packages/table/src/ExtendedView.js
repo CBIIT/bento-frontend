@@ -25,7 +25,7 @@ const searchBarContainerStyle = {
   display: 'flex',
   alignItems: 'center',
   marginRight: 'auto',
-  paddingLeft: '20px',
+  paddingLeft: '30px',
 };
 
 const getSearchBarWrapperStyle = (isFocused) => ({
