@@ -563,8 +563,14 @@ const styles = () => ({
     width: '100%',
   },
   unknownAgesRadioGroup: {
-    flexDirection: 'row',
-    gap: '10px',
+    display: 'grid',
+    gridTemplateColumns: '108px minmax(0, 1fr)',
+    gridAutoRows: '24px',
+    gap: 0,
+    '& svg': {
+      width: '22px',
+      height: '22px',
+    },
   },
   radioLabel: (props) => (props.facet.style && props.facet.style.radioLabel
     ? props.facet.style.radioLabel
