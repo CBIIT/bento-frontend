@@ -165,15 +165,28 @@ export const UploadModalGenerator = (uiConfig = DEFAULT_CONFIG) => {
           return;
         }
 
-        // Split content by lines and commas
+        // Keep the submitted case. Stored participant IDs are case-sensitive,
+        // so uppercasing "JG-Fx" before lookup reports it as unmatched.
         const searchTokens = content
           .split(/[,\n]/g)
-          .map((e) => e.trim().replace('\r', '').toUpperCase())
+          .map((e) => e.trim().replace('\r', ''))
           .filter((e) => e && e.length > 0);
 
         const { matched, unmatched } = await searchMatches(searchTokens);
-        setMatchIds(matched);
-        setUnmatchedIds(unmatched);
+        const matchedRows = Array.isArray(matched) ? matched : [];
+        const matchedIds = new Set(
+          matchedRows
+            .map((row) => (row && row[matchLocalFindId] != null
+              ? String(row[matchLocalFindId]).trim().toUpperCase()
+              : null))
+            .filter(Boolean),
+        );
+        const reportedUnmatched = Array.isArray(unmatched) ? unmatched : searchTokens;
+        const remainingUnmatched = reportedUnmatched.filter(
+          (token) => !matchedIds.has(String(token).trim().toUpperCase()),
+        );
+        setMatchIds(matchedRows);
+        setUnmatchedIds(remainingUnmatched);
       };
 
       const handleChange = ({ target: { value } }) => {
