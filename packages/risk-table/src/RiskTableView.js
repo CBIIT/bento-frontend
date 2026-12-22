@@ -161,7 +161,10 @@ const styles = () => ({
     overflow: 'hidden',
   },
   table: {
+    tableLayout: 'fixed',
     width: '100%',
+    maxWidth: '576px',
+    marginInline: 'auto',
     borderCollapse: 'collapse',
     marginTop: '30px',
     marginBottom: '30px',
@@ -176,14 +179,14 @@ const styles = () => ({
     color: '#333333',
     border: 'none',
     fontFamily: 'Nunito, sans-serif',
-    width: '130px',
+    width: '80px',
     minWidth: 0,
     overflow: 'hidden',
     textOverflow: 'ellipsis',
     whiteSpace: 'nowrap',
   },
   emptyHeaderCell: {
-    width: '15px',
+    width: '6px',
     padding: 0,
   },
   secondHeaderCell: {
@@ -202,7 +205,7 @@ const styles = () => ({
     overflow: 'hidden',
     textOverflow: 'ellipsis',
     whiteSpace: 'nowrap',
-    padding: '4px 4px',
+    padding: '4px 2px',
   },
   headerCell: {
     textAlign: 'center',
@@ -217,7 +220,7 @@ const styles = () => ({
     letterSpacing: '0.02em',
     minWidth: 0,
     overflow: 'hidden',
-    padding: '4px 4px',
+    padding: '4px 2px',
     textOverflow: 'ellipsis',
     whiteSpace: 'nowrap',
   },
@@ -230,7 +233,7 @@ const styles = () => ({
   cohortCell: {
     verticalAlign: 'middle',
     whiteSpace: 'nowrap',
-    width: '130px',
+    width: '80px',
   },
   emptyDataCell: {
     borderBottom: '1px solid #666666',
@@ -263,7 +266,7 @@ const styles = () => ({
   },
   secondDataCell: {
     position: 'relative',
-    padding: '12px 16px',
+    padding: '12px 4px',
     textAlign: 'center',
     verticalAlign: 'middle',
     fontSize: '11px',
@@ -278,7 +281,7 @@ const styles = () => ({
     whiteSpace: 'nowrap',
   },
   dataCell: {
-    padding: '12px 16px',
+    padding: '12px 4px',
     textAlign: 'center',
     verticalAlign: 'middle',
     fontSize: '11px',
